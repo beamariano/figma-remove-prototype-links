@@ -1,0 +1,15 @@
+<html>
+  <body style="font-family: sans-serif; padding: 16px; width: 220px;">
+    <h3 style="margin-top: 0;">Remove Prototype Links</h3>
+    <p style="font-size: 13px; color: #555;">Removes all "Open Link" interactions while keeping other prototype interactions intact.</p>
+    <button id="page" style="width: 100%; padding: 8px; margin-bottom: 8px; cursor: pointer;">Remove from Entire Page</button>
+    <button id="selection" style="width: 100%; padding: 8px; cursor: pointer;">Remove from Selection Only</button>
+
+    <script>
+      document.getElementById("page").onclick = () =>
+        parent.postMessage({ pluginMessage: { type: "page" } }, "*");
+      document.getElementById("selection").onclick = () =>
+        parent.postMessage({ pluginMessage: { type: "selection" } }, "*");
+    </script>
+  </body>
+</html>
