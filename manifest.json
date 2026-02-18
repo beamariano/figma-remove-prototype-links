@@ -1,5 +1,5 @@
 {
-  "name": "Remove Prototype Links",
+  "name": "Remove Prototype Links (Local)",
   "id": "remove-prototype-links",
   "api": "1.0.0",
   "main": "code.js",
